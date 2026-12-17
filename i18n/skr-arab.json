@@ -1,13 +1,34 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wikibase-export-description": "ورتکار دوست Wikibase برآمد ورقہ شامل کریندے",
+	"special-wikibase-export": "Wikibase برآمد",
+	"special-wikibase-export-config": "Wikibase برآمد ترتیب",
+	"wikibase-export-intro": "پہلے، اوہ شئیں چݨو جنہاں کیتے تہاکوں ڈیٹا چاہیدے۔ ݙوجھا، اوہ ویلہ حد چݨو جیندے کیتے تہاکوں ڈیٹا چاہیدے۔ تریجھا، اوہ متغیر چݨو جیڑھے تہاکوں CSV فائل وچ چاہیدے ہن۔ چھیکڑ وچ، CSV فائل گھنݨ کیتے \"$1\" دباؤ۔",
+	"wikibase-export-intro-admin-notice": "منتظم دے طور تے، تساں [[MediaWiki:WikibaseExport|ایں فارم دی ترتیب کر سڳدے ہو]]۔",
 	"wikibase-export-language-heading": "زبان برآمد کرو",
+	"wikibase-export-subjects-heading": "برآمد کرݨ آلیاں ہستیاں",
+	"wikibase-export-subjects-placeholder": "ہستیاں ڳولو",
+	"wikibase-export-grouped-statements-heading": "سال مطابق گروہ بند قدراں",
 	"wikibase-export-start-year": "شروع کرݨ دا سال",
 	"wikibase-export-end-year": "مکݨ دا سال",
+	"wikibase-export-ungrouped-statements-heading": "غیر گروہ بند قدراں",
+	"wikibase-export-statement-group-all": "ساریاں خصوصیاتاں دیاں قدراں",
+	"wikibase-export-statements-placeholder": "خصوصیاتاں ڳولو",
 	"wikibase-export-config-heading": "کالم ہیڈر",
+	"wikibase-export-config-header-id": "خاصیت ID (مثال: \"P1 2022\")",
+	"wikibase-export-config-header-label": "خاصیت لیبل (مثال: \"آپریٹنگ آمدن 2022\")",
 	"wikibase-export-download": "ڈاؤن لوڈ",
-	"wikibase-export-config-help-example": "پوری مثال"
+	"wikibase-export-config-invalid-errors": "تہاݙیاں تبدیلیاں محفوظ کائنی تھئیاں۔ انھاں وچ ہیٹھ آلی {{PLURAL:$1|خرابی|خرابیاں}} ہن:$2",
+	"wikibase-export-config-incomplete": "کہیں منتظم کوں ورتݨ توں پہلے Wikibase Export ترتیب ݙیوݨ دی لوڑ ہے۔",
+	"wikibase-export-config-incomplete-link": "تساں [[MediaWiki:WikibaseExport|ایہ فارم ترتیب ݙے سڳدو]]۔",
+	"wikibase-export-config-help-documentation": "تساں ترمیم علاقے دے ہیٹھ [[#Documentation|ترتیب دستاویز ݙیکھ سڳدو]]۔",
+	"wikibase-export-config-help": "ترتیب دستاویز",
+	"wikibase-export-config-help-example": "پوری مثال",
+	"wikibase-export-config-help-messages": "تساں ہیٹھ آلے برآمد ورقہ عبارت ٹکڑے بدل سڳدو:",
+	"wikibase-export-config-help-message-customization": "انٹرفیس سنیہے حسب ضرورت بݨاوݨا"
 }
